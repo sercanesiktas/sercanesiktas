@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://hayalai.app"><img src="https://img.shields.io/badge/HayalAI-hayalai.app-8B7BFF?style=flat-square" alt="HayalAI"></a>
-  <a href="https://github.com/sercanesiktas?tab=repositories"><img src="https://img.shields.io/badge/Open%20source-12%20repositories-2FBF71?style=flat-square" alt="Repositories"></a>
 </p>
 
 ### About
