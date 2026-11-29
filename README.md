@@ -1,14 +1,3 @@
-<h1 align="center">Sercan Eşiktaş</h1>
-
-<p align="center">
-  Software developer from Istanbul<br>
-  <sub>Web applications, security, and small open source tools</sub>
-</p>
-
-<p align="center">
-  <a href="https://hayalai.app"><img src="https://img.shields.io/badge/HayalAI-hayalai.app-8B7BFF?style=flat-square" alt="HayalAI"></a>
-</p>
-
 ### About
 
 I was born in 1996 in Yalova, Turkey. I started with PHP and MySQL at 14 and have been building things for over a decade since. These days I work mostly with Laravel, React, Angular, TypeScript and Node.js, and I have a background in web security.
