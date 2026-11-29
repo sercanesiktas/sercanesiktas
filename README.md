@@ -51,15 +51,12 @@ Outside of client work, I write small, focused open source tools — the kind th
   <img src="https://img.shields.io/badge/License-MIT-2FBF71?style=flat-square&labelColor=0D1117" alt="MIT">
 </p>
 
-Most of my open source time goes into **[HayalAI](https://github.com/sercanesiktas/hayalai)**: an open library of **17,086 prompts**, each with a **Turkish description** of what it does, so you don't need to read the English text first.
+My main project. 17,086 prompts, every one with a Turkish description, pulled together from open catalogs and kept up to date by a daily job that also picks a prompt of the day.
 
-- 🔎 Browse and search it at **[hayalai.app](https://hayalai.app)**, or take the raw data: [`prompts.csv`](https://github.com/sercanesiktas/hayalai/blob/main/prompts.csv) and Markdown files per category
-- 🤖 **[hayalai-mcp](https://github.com/sercanesiktas/hayalai-mcp)** lets Claude Code, Cursor and other AI clients search the library directly
-- 🔤 **[karakter-testi](https://github.com/sercanesiktas/karakter-testi)** checks whether image models render Turkish letters (ç, ğ, ı, İ, ö, ş, ü) correctly
-- 🔧 **[Field notes](https://github.com/sercanesiktas/hayalai/blob/main/SAGLAYICI-NOTLARI.md)**: image generation providers, free tiers and costs, Laravel on shared hosting
-- ☀️ A new **prompt of the day** is picked automatically, every day
-
-Free, open source, MIT licensed.
+- 🔎 **[hayalai.app](https://hayalai.app)** — browse and search it, or grab [`prompts.csv`](https://github.com/sercanesiktas/hayalai/blob/main/prompts.csv) directly
+- 🤖 **[hayalai-mcp](https://github.com/sercanesiktas/hayalai-mcp)** — search the library from Claude Code, Cursor and similar clients
+- 🔤 **[karakter-testi](https://github.com/sercanesiktas/karakter-testi)** — tests whether image models render Turkish letters (ç, ğ, ı, İ, ö, ş, ü) correctly
+- 🔧 **[Field notes](https://github.com/sercanesiktas/hayalai/blob/main/SAGLAYICI-NOTLARI.md)** — what I learned running this on shared hosting with free-tier image APIs
 
 ## 🧰 Small tools
 
