@@ -1,0 +1,11 @@
+{
+  "appId": "com.vektorislab.fateofcubes",
+  "appName": "Fate of Cubes",
+  "webDir": "www",
+  "backgroundColor": "#f5ede0",
+  "ios": {
+    "backgroundColor": "#f5ede0",
+    "contentInset": "never",
+    "scrollEnabled": false
+  }
+}

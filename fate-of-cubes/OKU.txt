@@ -1,0 +1,22 @@
+Fate of Cubes — App Store paketi
+================================
+
+Bu klasörde oyunun iOS projesi hazır. Xcode dışında bir şey kurmana gerek yok.
+
+1. Klasörü Mac'e kopyala.
+2. Xcode ile şu dosyayı aç: ios/App/App.xcodeproj
+3. Solda App projesini seç → Signing & Capabilities → Team alanında
+   kendi Apple Developer ekibini seç. Bundle ID: com.vektorislab.fateofcubes
+4. Üstten bir iPhone seç ve Run ile oyunu dene. Reklamlar test reklamı değil,
+   gerçek reklamdır; kendi reklamlarına tıklama.
+5. Product → Archive → Distribute App → App Store Connect → Upload.
+6. Mağaza metinleri, kategori, yaş ve gizlilik cevapları: Magaza/YUKLE.md
+   İkon: Magaza/ikon-1024.png · Ekran görüntüleri: Magaza/ekranlar/
+7. Gizlilik politikası adresi: https://apps.vektorislab.workers.dev/legal/privacy.html
+8. Destek adresi: https://apps.vektorislab.workers.dev/fate-of-cubes/
+
+Notlar:
+- Bu zip'te oyunun çalışan web kopyası ve iOS projesi var; ayrıca kaynak kod gerekmez.
+- www/ ve ios/App/App/public/ hazır; npm çalıştırmadan Xcode ile açılabilir.
+- AdMob uygulama kimliği Info.plist içinde, reklam birimleri www/reklam.js içinde.
+- Ayrıntılı adımlar: KURULUM.md

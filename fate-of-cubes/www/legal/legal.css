@@ -1,0 +1,138 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f5ede0;
+  --card: #fffdf8;
+  --txt: #2b2140;
+  --mute: #6e6380;
+  --line: #e2d5c2;
+  --accent: #246b62;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1d1729;
+    --card: #2a2140;
+    --txt: #f5ede0;
+    --mute: #b9aecb;
+    --line: #3a2f52;
+    --accent: #6fd3c2;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 24px 18px 48px;
+  background: var(--bg);
+  color: var(--txt);
+  font:
+    16px/1.65 system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 28px 24px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+}
+header {
+  margin-bottom: 22px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.brand {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+h1 {
+  margin: 6px 0 8px;
+  font-size: 28px;
+  line-height: 1.15;
+}
+h2 {
+  margin: 30px 0 8px;
+  font-size: 19px;
+  line-height: 1.25;
+}
+p,
+li {
+  margin: 8px 0;
+}
+ul {
+  padding-left: 1.2em;
+}
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.meta {
+  margin: 0;
+  font-size: 13px;
+  color: var(--mute);
+}
+.langs {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+  font-size: 13px;
+}
+.langs a {
+  padding: 3px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--mute);
+  text-decoration: none;
+}
+.langs a[aria-current="page"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--bg);
+}
+.note {
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 14px;
+  color: var(--mute);
+}
+footer {
+  margin-top: 30px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--mute);
+}
+@media (max-width: 480px) {
+  body {
+    padding: 12px 10px 32px;
+  }
+  main {
+    padding: 22px 16px;
+    border-radius: 16px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+}
+@media print {
+  body {
+    padding: 0;
+    background: #fff;
+    color: #000;
+  }
+  main {
+    padding: 0;
+    border: 0;
+  }
+  a {
+    color: #000;
+  }
+}
